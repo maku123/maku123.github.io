@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manish Kumar | Software Engineer</title>
+    <style>
+        /* --- Basic Setup --- */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+            margin-top: 0;
+        }
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- Header / Hero Section --- */
+        .hero {
+            background-color: #ffffff;
+            padding: 40px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        .hero .subtitle {
+            font-size: 1.2em;
+            color: #555;
+            margin-bottom: 25px;
+        }
+        .hero-links a {
+            display: inline-block;
+            margin: 0 12px;
+            font-weight: 600;
+            font-size: 1.1em;
+        }
+
+        /* --- Content Sections --- */
+        .section {
+            background-color: #ffffff;
+            margin-top: 25px;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .section h2 {
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* --- Experience Section --- */
+        .job {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .job:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .job-header h3 {
+            margin: 0;
+        }
+        .job-header span {
+            font-style: italic;
+            color: #777;
+        }
+        .job ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+        .job li {
+            margin-bottom: 8px;
+        }
+
+        /* --- Skills Section --- */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .skills-category h4 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .skills-category ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0;
+        }
+        .skills-category li {
+            background-color: #f0f4f8;
+            color: #444;
+            display: inline-block;
+            padding: 5px 12px;
+            margin: 4px;
+            border-radius: 15px;
+            font-size: 0.9em;
+        }
+        
+        /* --- Achievements --- */
+        .achievements-list li {
+            margin-bottom: 10px;
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header class="hero">
+            <h1>Manish Kumar</h1>
+            <p class="subtitle">Software Engineer (Backend & Data Systems)</p>
+            <div class="hero-links">
+                <a href="mailto:manishkumar339k@gmail.com">Email</a>
+                <a href="https://www.linkedin.com/in/manish-kumar-iiitl/">LinkedIn</a>
+                <a href="https://github.com/maku123">GitHub</a>
+            </div>
+        </header>
+
+        <section class="section">
+            <h2>About Me</h2>
+            <p>
+                Software Engineer with two years of experience in backend systems and data pipeline development. Passionate about enhancing system reliability and improving developer productivity. Skilled in using modern technologies like Go, TypeScript, and AI-powered tools to optimize code and accelerate development cycles. Possesses strong analytical and problem-solving abilities, honed through a successful competitive programming background.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Experience</h2>
+            <div class="job">
+                <div class="job-header">
+                    <h3>Software Engineer</h3>
+                    <span>Apr 2024 – Present</span>
+                </div>
+                <ul>
+                    <li>Responsible for designing, developing, and maintaining backend systems and data pipelines.</li>
+                    <li>Focus on enhancing system reliability, improving developer productivity, and ensuring data integrity between microservices.</li>
+                    <li>Work with Go, TypeScript, Node.js, and various data technologies to build and scale integrations.</li>
+                    <li>Leverage AI-powered tools to optimize development workflows and accelerate bug fixes.</li>
+                </ul>
+            </div>
+            <div class="job">
+                <div class="job-header">
+                    <h3>Backend Engineer Intern</h3>
+                    <span>Sep 2023 – Mar 2024</span>
+                </div>
+                <ul>
+                    <li>Contributed to the development of backend data processing services.</li>
+                    <li>Assisted in implementing new data ingestion features, including integration with cloud storage.</li>
+                    <li>Identified and resolved bugs to improve overall system stability.</li>
+                </ul>
+            </div>
+            <div class="job">
+                <div class="job-header">
+                    <h3>Software Development Engineer Intern</h3>
+                    <span>Jan 2023 – Jun 2023</span>
+                </div>
+                <ul>
+                    <li>Worked on backend microservices for a large-scale e-commerce platform.</li>
+                    <li>Contributed to a service migration project aimed at reducing page latency.</li>
+                    <li>Collaborated with senior engineers to design and implement new system components in Java.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skills-category">
+                    <h4>Languages</h4>
+                    <ul>
+                        <li>Go</li>
+                        <li>JavaScript</li>
+                        <li>TypeScript</li>
+                        <li>Java</li>
+                        <li>SQL</li>
+                        <li>C++</li>
+                    </ul>
+                </div>
+                <div class="skills-category">
+                    <h4>Backend</h4>
+                    <ul>
+                        <li>Node.js</li>
+                        <li>Microservices</li>
+                        <li>REST APIs</li>
+                        <li>Dropwizard</li>
+                    </ul>
+                </div>
+                <div class="skills-category">
+                    <h4>Cloud & Databases</h4>
+                    <ul>
+                        <li>AWS (S3)</li>
+                        <li>PostgreSQL</li>
+                        <li>Snowflake</li>
+                        <li>Redshift</li>
+                        <li>Databricks</li>
+                        <li>Firebase</li>
+                    </ul>
+                </div>
+                <div class="skills-category">
+                    <h4>DevOps & Monitoring</h4>
+                    <ul>
+                        <li>Docker</li>
+                        <li>Kubernetes</li>
+                        <li>CI/CD</li>
+                        <li>Prometheus</li>
+                        <li>Grafana</li>
+                    </ul>
+                </div>
+                <div class="skills-category">
+                    <h4>AI / ML</h4>
+                    <ul>
+                        <li>PyTorch</li>
+                        <li>TensorFlow</li>
+                        <li>Hugging Face</li>
+                        <li>OpenAI API</li>
+                    </ul>
+                </div>
+                <div class="skills-category">
+                    <h4>Agentic AI Tools</h4>
+                    <ul>
+                        <li>LangChain</li>
+                        <li>LlamaIndex</li>
+                        <li>Cursor</li>
+                        <li>Augment</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Projects</h2>
+            <div class="job">
+                <div class="job-header">
+                    <h3><a href="https://github.com/maku123/IIITL-Elective-Selector" target="_blank">Elective Selector Android App</a></h3>
+                    <span>Team Project</span>
+                </div>
+                <ul>
+                    <li>Designed and developed an Android application with separate portals for students and admins to manage elective course selection on a First-Come-First-Serve basis.</li>
+                    <li><b>Technology Used:</b> Android Studio, Java, Firebase, OOP, Git/Github</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Achievements</h2>
+            <ul class="achievements-list">
+                <li><b>ICPC India 2021 Preliminary Online Round:</b> Team Rank 495/4992.</li>
+                <li><b>Google KickStart 2021 (Round G):</b> Global Rank 885.</li>
+                <li><b>Leetcode Biweekly Contest 67:</b> Global Rank 412/10035 (Solved all problems).</li>
+                <li><b>CodeChef Profile (5-Star):</b> Max Rating 2027</li>
+                <li><b>CodeForces Profile (Specialist):</b> Max Rating 1534</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>© 2025 Manish Kumar. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
